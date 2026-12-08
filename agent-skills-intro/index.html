@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Skills Intro | upuractice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-btn" class="menu-btn" type="button">☰ 目次</button>
+      <a class="brand" href="../">
+        <span class="brand-mark">u</span>
+        <span>upuractice</span>
+      </a>
+      <span class="topbar-sep">/</span>
+      <span id="topbar-title" class="topbar-lab-title"></span>
+    </div>
+    <div class="topbar-right">
+      <a id="back-labs" class="topbar-link" href="../">← ラボ一覧</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-ja" class="lang-btn active" type="button">日本語</button>
+        <button id="btn-en" class="lang-btn" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="codelab-shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-meta">
+        <span id="rem-time"></span>
+        <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      </div>
+      <ol id="step-list" class="step-list"></ol>
+    </aside>
+
+    <main class="main-area">
+      <article class="step-card">
+        <header class="step-header">
+          <div id="step-kicker" class="step-kicker"></div>
+          <h1 id="step-title"></h1>
+        </header>
+        <div id="step-body" class="step-body"></div>
+      </article>
+    </main>
+  </div>
+
+  <nav class="step-nav" aria-label="Step Navigation">
+    <button id="prev-btn" class="nav-btn" type="button"></button>
+    <span id="nav-pos" class="nav-pos"></span>
+    <button id="next-btn" class="nav-btn primary" type="button"></button>
+  </nav>
+
+  <script src="./lab-data.js"></script>
+  <script src="../assets/codelab.js"></script>
+</body>
+</html>

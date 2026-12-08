@@ -2,6 +2,21 @@
    To add a new lab: create <slug>/index.html + <slug>/lab-data.js and add one entry below. */
 window.UPURACTICE_CATALOG = [
   {
+    slug: "algorithm-optimization-agy",
+    updated: "2026-12-08",
+    tags: ["Antigravity", "AlphaEvolve", "Optimization", "Google Cloud"],
+    duration: { ja: "約 60〜90 分", en: "~60–90 min" },
+    level: { ja: "初級〜中級", en: "Beginner–Intermediate" },
+    title: {
+      ja: "エージェントでアルゴリズムを最適化する：Antigravity ハンズオン & AlphaEvolve 解説",
+      en: "Optimizing Algorithms with Agents: Antigravity Hands-on & AlphaEvolve Overview",
+    },
+    summary: {
+      ja: "評価関数を羅針盤に AI エージェントがコードを自律改善するループを、円詰め問題・巡回セールスマン問題（TSP）の 2 題で体験し、大規模進化的探索の AlphaEvolve とビジネス応用まで学びます。",
+      en: "Experience evaluator-guided algorithmic optimization with Antigravity on Circle Packing and the Travelling Salesman Problem (TSP), learn exploration tips, and see how AlphaEvolve scales the loop.",
+    },
+  },
+  {
     slug: "agent-skills-intro",
     updated: "2026-12-08",
     tags: ["Agent Skills", "Antigravity", "Google Cloud", "Security"],

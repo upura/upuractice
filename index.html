@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>upuractice — Hands-on Labs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="brand" href="./">
+        <span class="brand-mark">u</span>
+        <span>upuractice</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <a class="topbar-link" href="https://upura.github.io/" target="_blank" rel="noopener">upura.github.io</a>
+      <a class="topbar-link" href="https://github.com/upura" target="_blank" rel="noopener">GitHub</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-ja" class="lang-btn active" type="button">日本語</button>
+        <button id="btn-en" class="lang-btn" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="portal-container">
+    <section class="portal-hero">
+      <span id="eyebrow" class="portal-eyebrow">HANDS-ON LABS</span>
+      <h1 id="hero-title">upuractice</h1>
+      <p id="hero-desc"></p>
+    </section>
+
+    <section class="portal-controls">
+      <div id="tag-filters" class="tag-filters"></div>
+      <input id="search-input" class="search-input" type="search" />
+    </section>
+
+    <section id="lab-grid" class="lab-grid"></section>
+
+    <footer class="portal-footer">
+      <span>© Shotaro Ishihara (<a href="https://upura.github.io/" target="_blank" rel="noopener">upura.github.io</a>)</span>
+      <span>Hosted on GitHub Pages</span>
+    </footer>
+  </main>
+
+  <script src="./labs.js"></script>
+  <script src="./assets/portal.js"></script>
+</body>
+</html>

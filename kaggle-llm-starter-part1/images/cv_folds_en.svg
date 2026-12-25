@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="392" viewBox="0 0 820 392" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="392" rx="8" />
+
+  <text class="t-title" x="20" y="28">Stratified 5-Fold Cross-Validation (CV), val_200 Subset &amp; OOF Predictions</text>
+
+  <!-- Full train.csv bar -->
+  <rect class="blue" x="104" y="42" width="524" height="34" rx="6" />
+  <text class="t-sub t-blue" x="366.0" y="63" text-anchor="middle">train.csv: All 57,477 rows (A 34.9% / B 34.2% / Tie 30.9% preserved in every fold)</text>
+
+  <line x1="154.0" y1="148" x2="154.0" y2="288" stroke="#137333" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3,3" /><line x1="260.0" y1="182" x2="260.0" y2="288" stroke="#137333" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3,3" /><line x1="366.0" y1="216" x2="366.0" y2="288" stroke="#137333" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3,3" /><line x1="472.0" y1="250" x2="472.0" y2="288" stroke="#137333" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3,3" /><line x1="578.0" y1="284" x2="578.0" y2="288" stroke="#137333" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3,3" />
+  <text class="t-mono" x="154.0" y="114" text-anchor="middle">Fold 0</text><text class="t-mono" x="260.0" y="114" text-anchor="middle">Fold 1</text><text class="t-mono" x="366.0" y="114" text-anchor="middle">Fold 2</text><text class="t-mono" x="472.0" y="114" text-anchor="middle">Fold 3</text><text class="t-mono" x="578.0" y="114" text-anchor="middle">Fold 4</text><rect x="16" y="119" width="618" height="32" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1" /><text class="t-sub" x="26" y="140">Split 1</text><rect class="amber" x="104" y="122" width="100" height="26" rx="4" /><text class="t-small t-amber" x="154.0" y="139" text-anchor="middle">Val (1/5)</text><rect class="blue-soft" x="210" y="122" width="100" height="26" rx="4" /><text class="t-small t-blue" x="260.0" y="139" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="316" y="122" width="100" height="26" rx="4" /><text class="t-small t-blue" x="366.0" y="139" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="422" y="122" width="100" height="26" rx="4" /><text class="t-small t-blue" x="472.0" y="139" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="528" y="122" width="100" height="26" rx="4" /><text class="t-small t-blue" x="578.0" y="139" text-anchor="middle">Train (4/5)</text><text class="t-sub" x="26" y="174">Split 2</text><rect class="blue-soft" x="104" y="156" width="100" height="26" rx="4" /><text class="t-small t-blue" x="154.0" y="173" text-anchor="middle">Train (4/5)</text><rect class="amber" x="210" y="156" width="100" height="26" rx="4" /><text class="t-small t-amber" x="260.0" y="173" text-anchor="middle">Val (1/5)</text><rect class="blue-soft" x="316" y="156" width="100" height="26" rx="4" /><text class="t-small t-blue" x="366.0" y="173" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="422" y="156" width="100" height="26" rx="4" /><text class="t-small t-blue" x="472.0" y="173" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="528" y="156" width="100" height="26" rx="4" /><text class="t-small t-blue" x="578.0" y="173" text-anchor="middle">Train (4/5)</text><text class="t-sub" x="26" y="208">Split 3</text><rect class="blue-soft" x="104" y="190" width="100" height="26" rx="4" /><text class="t-small t-blue" x="154.0" y="207" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="210" y="190" width="100" height="26" rx="4" /><text class="t-small t-blue" x="260.0" y="207" text-anchor="middle">Train (4/5)</text><rect class="amber" x="316" y="190" width="100" height="26" rx="4" /><text class="t-small t-amber" x="366.0" y="207" text-anchor="middle">Val (1/5)</text><rect class="blue-soft" x="422" y="190" width="100" height="26" rx="4" /><text class="t-small t-blue" x="472.0" y="207" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="528" y="190" width="100" height="26" rx="4" /><text class="t-small t-blue" x="578.0" y="207" text-anchor="middle">Train (4/5)</text><text class="t-sub" x="26" y="242">Split 4</text><rect class="blue-soft" x="104" y="224" width="100" height="26" rx="4" /><text class="t-small t-blue" x="154.0" y="241" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="210" y="224" width="100" height="26" rx="4" /><text class="t-small t-blue" x="260.0" y="241" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="316" y="224" width="100" height="26" rx="4" /><text class="t-small t-blue" x="366.0" y="241" text-anchor="middle">Train (4/5)</text><rect class="amber" x="422" y="224" width="100" height="26" rx="4" /><text class="t-small t-amber" x="472.0" y="241" text-anchor="middle">Val (1/5)</text><rect class="blue-soft" x="528" y="224" width="100" height="26" rx="4" /><text class="t-small t-blue" x="578.0" y="241" text-anchor="middle">Train (4/5)</text><text class="t-sub" x="26" y="276">Split 5</text><rect class="blue-soft" x="104" y="258" width="100" height="26" rx="4" /><text class="t-small t-blue" x="154.0" y="275" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="210" y="258" width="100" height="26" rx="4" /><text class="t-small t-blue" x="260.0" y="275" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="316" y="258" width="100" height="26" rx="4" /><text class="t-small t-blue" x="366.0" y="275" text-anchor="middle">Train (4/5)</text><rect class="blue-soft" x="422" y="258" width="100" height="26" rx="4" /><text class="t-small t-blue" x="472.0" y="275" text-anchor="middle">Train (4/5)</text><rect class="amber" x="528" y="258" width="100" height="26" rx="4" /><text class="t-small t-amber" x="578.0" y="275" text-anchor="middle">Val (1/5)</text>
+  <line class="arrow-green" x1="154.0" y1="288" x2="154.0" y2="322" /><line class="arrow-green" x1="260.0" y1="288" x2="260.0" y2="322" /><line class="arrow-green" x1="366.0" y1="288" x2="366.0" y2="322" /><line class="arrow-green" x1="472.0" y1="288" x2="472.0" y2="322" /><line class="arrow-green" x1="578.0" y1="288" x2="578.0" y2="322" />
+
+  <!-- Clean routed path above column headers from Fold 0 Val to val_200 box -->
+  <path class="arrow-amber" d="M 154 122 L 154 92 L 725 92 L 725 118" />
+  <rect class="amber" x="644" y="122" width="162" height="76" rx="7" />
+  <text class="t-mono t-amber" x="725" y="144" text-anchor="middle">val_200.parquet</text>
+  <text class="t-small" x="725" y="163" text-anchor="middle">200 rows from Fold 0</text>
+  <text class="t-small t-amber" x="725" y="181" text-anchor="middle">(Zero overlap w/ Train)</text>
+
+  <!-- Split 1 note box -->
+  <rect class="panel" x="644" y="210" width="162" height="74" rx="7" />
+  <text class="t-small" x="725" y="232" text-anchor="middle">Part 1 Gemma 3 runs</text>
+  <text class="t-small t-blue" x="725" y="250" text-anchor="middle">Split 1 (Train Folds 1-4,</text>
+  <text class="t-small t-blue" x="725" y="268" text-anchor="middle">Validate on Fold 0)</text>
+
+  <!-- OOF Bar -->
+  <text class="t-sub t-green" x="22" y="345">OOF Preds</text>
+  <rect class="green" x="104" y="326" width="524" height="30" rx="6" />
+  <line x1="207" y1="326" x2="207" y2="356" stroke="#81c995" stroke-width="1.2" />
+  <line x1="313" y1="326" x2="313" y2="356" stroke="#81c995" stroke-width="1.2" />
+  <line x1="419" y1="326" x2="419" y2="356" stroke="#81c995" stroke-width="1.2" />
+  <line x1="525" y1="326" x2="525" y2="356" stroke="#81c995" stroke-width="1.2" />
+  <text class="t-mono t-green" x="154" y="345" text-anchor="middle">Fold 0</text>
+  <text class="t-mono t-green" x="260" y="345" text-anchor="middle">Fold 1</text>
+  <text class="t-mono t-green" x="366" y="345" text-anchor="middle">Fold 2</text>
+  <text class="t-mono t-green" x="472" y="345" text-anchor="middle">Fold 3</text>
+  <text class="t-mono t-green" x="578" y="345" text-anchor="middle">Fold 4</text>
+
+  <text class="t-small t-green" x="410" y="378" text-anchor="middle">Stitch the 5 out-of-fold Val predictions → Leak-free predictions for all 57,477 rows (Overall CV &amp; Part 2 Ensemble)</text>
+
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="244" viewBox="0 0 820 244" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="244" rx="8" />
+
+  <text class="t-title" x="20" y="28">データリークを防ぎながらテキストを数値特徴量に変換して LightGBM を学習する流れ</text>
+
+  <!-- Input box -->
+  <rect class="panel" x="14" y="52" width="166" height="168" rx="8" />
+  <text class="t-sub" x="97" y="78" text-anchor="middle">生テキスト（全 57,477 件）</text>
+  <rect class="card" x="26" y="94" width="142" height="36" rx="5" />
+  <text class="t-small" x="97" y="116" text-anchor="middle">Prompt（質問）</text>
+  <rect class="blue-soft" x="26" y="140" width="142" height="44" rx="5" />
+  <text class="t-mono t-blue" x="97" y="166" text-anchor="middle" font-size="10.2">Response A / B</text>
+
+  <!-- Split arrows -->
+  <path class="arrow-blue" d="M 180 112 L 204 112 L 204 88 L 222 88" />
+  <path class="arrow-amber" d="M 180 160 L 204 160 L 204 178 L 222 178" />
+
+  <!-- Branch 1: Row-wise Meta Features -->
+  <rect class="blue-soft" x="226" y="46" width="380" height="82" rx="8" />
+  <text class="t-sub t-blue" x="240" y="68">① 行単位のメタ特徴量（リークなし）</text>
+  <text class="t-small" x="240" y="89">文字数・単語数・差 (A-B)・対数比</text>
+  <text class="t-small" x="240" y="108">Markdown 記号（``` / ** / 箇条書き）・Jaccard</text>
+
+  <!-- Branch 2: Per-Fold TF-IDF + Inner CV -->
+  <rect class="amber" x="226" y="140" width="380" height="86" rx="8" />
+  <text class="t-sub t-amber" x="240" y="162">② 各 Fold の学習データ内だけで fit（リーク防止）</text>
+  <text class="t-small" x="240" y="184">TF-IDF (8,000 語) → コサイン類似度 + SVD (8 列)</text>
+  <text class="t-small" x="240" y="204">学習 Fold 内の 3 分割 inner-CV で線形分類確率を作成</text>
+
+  <!-- Merge arrows into LightGBM -->
+  <path class="arrow-green" d="M 606 88 L 628 88 L 628 124 L 646 124" />
+  <path class="arrow-green" d="M 606 182 L 628 182 L 628 148 L 646 148" />
+
+  <!-- LightGBM output -->
+  <rect class="green" x="650" y="56" width="156" height="160" rx="8" />
+  <text class="t-title t-green" x="728" y="84" text-anchor="middle">LightGBM</text>
+  <text class="t-small" x="728" y="106" text-anchor="middle">5-fold CV 学習</text>
+  <rect class="card" x="664" y="122" width="128" height="74" rx="6" />
+  <text class="t-mono t-green" x="728" y="150" text-anchor="middle">OOF = 1.0174</text>
+  <text class="t-mono t-blue" x="728" y="176" text-anchor="middle">val_200 = 1.0043</text>
+
+</svg>

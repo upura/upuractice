@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="320" rx="8" />
+
+  <!-- Left Panel -->
+  <rect class="panel" x="14" y="14" width="356" height="292" rx="8" />
+  <text class="t-title" x="28" y="38">1. ペアワイズ比較タスクの入出力</text>
+
+  <rect class="card" x="28" y="50" width="328" height="36" rx="6" />
+  <text class="t-body" x="40" y="73">質問（Prompt）：Python で CSV を読む方法は？</text>
+
+  <rect class="blue-soft" x="28" y="98" width="158" height="54" rx="6" />
+  <text class="t-sub t-blue" x="40" y="119">回答 A（Response A）</text>
+  <text class="t-small" x="40" y="139">コード例＋丁寧な解説</text>
+
+  <rect class="card" x="198" y="98" width="158" height="54" rx="6" />
+  <text class="t-sub" x="210" y="119">回答 B（Response B）</text>
+  <text class="t-small" x="210" y="139">短い一文のみの説明</text>
+
+  <line class="arrow-blue" x1="192" y1="158" x2="192" y2="182" />
+
+  <rect class="card" x="28" y="188" width="328" height="104" rx="6" />
+  <text class="t-sub" x="40" y="209">モデルの出力：3 クラスの予測確率（合計 = 1.0）</text>
+
+  <text class="t-mono" x="40" y="233">A wins</text>
+  <rect x="102" y="222" width="142" height="14" rx="3" fill="#1a73e8" />
+  <text class="t-mono t-blue" x="252" y="234">0.62</text>
+
+  <text class="t-mono" x="40" y="256">B wins</text>
+  <rect x="102" y="245" width="41" height="14" rx="3" fill="#94a3b8" />
+  <text class="t-mono" x="151" y="257">0.18</text>
+
+  <text class="t-mono" x="40" y="279">Tie</text>
+  <rect x="102" y="268" width="46" height="14" rx="3" fill="#f59e0b" />
+  <text class="t-mono" x="156" y="280">0.20</text>
+
+  <!-- Right Panel -->
+  <rect class="panel" x="384" y="14" width="422" height="292" rx="8" />
+  <text class="t-title" x="400" y="38">2. Multi-class Log Loss のペナルティ曲線 -log(p)</text>
+
+  <!-- Grid lines -->
+  <line x1="444" y1="256" x2="788" y2="256" stroke="#94a3b8" stroke-width="1.4" />
+  <line x1="444" y1="54" x2="444" y2="256" stroke="#94a3b8" stroke-width="1.4" />
+  <line x1="444" y1="206" x2="784" y2="206" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="444" y1="156" x2="784" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="444" y1="106" x2="784" y2="106" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Y ticks -->
+  <text class="t-muted" x="436" y="260" text-anchor="end">0</text>
+  <text class="t-muted" x="436" y="210" text-anchor="end">1.0</text>
+  <text class="t-muted" x="436" y="160" text-anchor="end">2.0</text>
+  <text class="t-muted" x="436" y="110" text-anchor="end">3.0</text>
+  <text class="t-muted" x="404" y="158" transform="rotate(-90 404 158)" text-anchor="middle">損失 (Loss)</text>
+
+  <!-- X ticks -->
+  <text class="t-muted" x="444" y="273" text-anchor="middle">0.0</text>
+  <text class="t-muted" x="557" y="273" text-anchor="middle">0.33</text>
+  <text class="t-muted" x="614" y="273" text-anchor="middle">0.50</text>
+  <text class="t-muted" x="716" y="273" text-anchor="middle">0.80</text>
+  <text class="t-muted" x="784" y="273" text-anchor="middle">1.0</text>
+  <text class="t-small" x="614" y="294" text-anchor="middle">正解クラスに割り当てた予測確率 p</text>
+
+  <!-- Uniform baseline dashed line -->
+  <line x1="444" y1="201.1" x2="784" y2="201.1" stroke="#d97706" stroke-width="1.3" stroke-dasharray="5,4" />
+  <text class="t-small t-amber" x="782" y="194.1" text-anchor="end">ベースライン 0</text>
+
+  <!-- Curve -->
+  <path d="M 452.5,71.6 L 457.6,95.1 L 462.7,111.0 L 467.8,123.0 L 472.9,132.7 L 478.0,140.9 L 483.1,147.9 L 488.2,154.0 L 493.3,159.4 L 498.4,164.4 L 503.5,168.9 L 508.6,173.0 L 513.7,176.8 L 518.8,180.3 L 523.9,183.6 L 529.0,186.7 L 534.1,189.6 L 539.2,192.4 L 544.3,195.0 L 549.4,197.4 L 554.5,199.8 L 559.6,202.1 L 564.7,204.2 L 569.8,206.3 L 574.9,208.3 L 580.0,210.2 L 585.1,212.0 L 590.2,213.8 L 595.3,215.5 L 600.4,217.2 L 605.5,218.8 L 610.6,220.3 L 615.7,221.8 L 620.8,223.3 L 625.9,224.7 L 631.0,226.1 L 636.1,227.5 L 641.2,228.8 L 646.3,230.0 L 651.4,231.3 L 656.5,232.5 L 661.6,233.7 L 666.7,234.8 L 671.8,236.0 L 676.9,237.1 L 682.0,238.2 L 687.1,239.2 L 692.2,240.3 L 697.3,241.3 L 702.4,242.3 L 707.5,243.3 L 712.6,244.2 L 717.7,245.2 L 722.8,246.1 L 727.9,247.0 L 733.0,247.9 L 738.1,248.7 L 743.2,249.6 L 748.3,250.5 L 753.4,251.3 L 758.5,252.1 L 763.6,252.9 L 768.7,253.7 L 773.8,254.5 L 778.9,255.2 L 784.0,256.0 L 784.0,256.0" fill="none" stroke="#1a73e8" stroke-width="2.6" />
+
+  <!-- Marker points -->
+  <circle cx="461.0" cy="106.2" r="5" fill="#c5221f" />
+  <text class="t-small t-red" x="471.0" y="110.2">自信過剰な外れ (p=0.05 → 3.00)</text>
+
+  <circle cx="557.3" cy="201.1" r="5" fill="#d97706" />
+  <text class="t-small t-amber" x="565.3" y="193.1">一様予測 1/3 (1.0986)</text>
+
+  <circle cx="716.0" cy="244.8" r="5" fill="#137333" />
+  <line x1="716.0" y1="238.8" x2="716.0" y2="172" stroke="#137333" stroke-width="1.2" stroke-dasharray="2,2" />
+  <text class="t-small t-green" x="782" y="166" text-anchor="end">確信度と一致した正解 (p=0.80 → 0.22)</text>
+
+</svg>

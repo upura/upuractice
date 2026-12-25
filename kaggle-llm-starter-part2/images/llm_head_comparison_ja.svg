@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="290" rx="8" />
+
+  <text class="t-title" x="20" y="28">LLM を使った 3 クラス分類の 2 つの定式化</text>
+
+  <!-- Method A -->
+  <rect class="panel" x="14" y="44" width="388" height="232" rx="8" />
+  <text class="t-sub t-blue" x="28" y="68">方式 A：次単語予測（AutoModelForCausalLM）</text>
+  <text class="t-muted" x="28" y="85">Part 1 Step 5 で採用（少データでも立ち上がりが早い）</text>
+
+  <rect class="blue-soft" x="28" y="100" width="360" height="36" rx="6" />
+  <text class="t-small t-blue" x="208" y="122" text-anchor="middle">Gemma 3 1B + LoRA（チャット形式プロンプト）</text>
+
+  <line class="arrow-blue" x1="208" y1="138" x2="208" y2="156" />
+
+  <rect class="green" x="28" y="160" width="360" height="54" rx="6" />
+  <text class="t-sub t-green" x="208" y="181" text-anchor="middle">事前学習済みの出力層 lm_head（H → 262,144）</text>
+  <text class="t-small" x="208" y="201" text-anchor="middle">最初から「A / B / C」の文字の意味を知っている</text>
+
+  <rect class="card" x="28" y="226" width="360" height="36" rx="6" />
+  <text class="t-small t-blue" x="208" y="248" text-anchor="middle">公開 Notebook：1.0872（TTA）→ 1.0856（温度補正）</text>
+
+  <!-- Method B -->
+  <rect class="panel" x="418" y="44" width="388" height="232" rx="8" />
+  <text class="t-sub" x="432" y="68">方式 B：分類ヘッド（AutoModelForSequenceClassification）</text>
+  <text class="t-muted" x="432" y="85">全件学習（4.6 万件）やマルチエポック学習で定番</text>
+
+  <rect class="blue-soft" x="432" y="100" width="360" height="36" rx="6" />
+  <text class="t-small t-blue" x="612" y="122" text-anchor="middle">Gemma 3 1B + LoRA（末尾トークンの隠れ状態）</text>
+
+  <line class="arrow-amber" x1="612" y1="138" x2="612" y2="156" />
+
+  <rect class="amber" x="432" y="160" width="360" height="54" rx="6" />
+  <text class="t-sub t-amber" x="612" y="181" text-anchor="middle">ランダム初期化の新規線形層 score（H → 3）</text>
+  <text class="t-small" x="612" y="201" text-anchor="middle">modules_to_save で 0 から学習＋温度スケーリングが有効</text>
+
+  <rect class="card" x="432" y="226" width="360" height="36" rx="6" />
+  <text class="t-small t-amber" x="612" y="248" text-anchor="middle">参照コードのみ（公開 Notebook では未実行）</text>
+
+</svg>

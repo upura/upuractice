@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="252" viewBox="0 0 820 252" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="252" rx="8" />
+
+  <text class="t-title" x="20" y="28">Heterogeneous Ensembling &amp; Leak-Free OOF Weight Optimization</text>
+
+  <!-- Family A -->
+  <rect class="panel" x="14" y="48" width="348" height="86" rx="8" />
+  <text class="t-sub t-green" x="28" y="71">Family A: Statistical &amp; Structural View</text>
+  <text class="t-small" x="28" y="92">Length / Ratio / Markdown + TF-IDF → LightGBM</text>
+  <rect class="green" x="28" y="102" width="190" height="24" rx="4" />
+  <text class="t-mono t-green" x="123" y="118" text-anchor="middle">OOF Preds P_lgbm (N, 3)</text>
+
+  <!-- Family B -->
+  <rect class="panel" x="14" y="150" width="348" height="86" rx="8" />
+  <text class="t-sub t-blue" x="28" y="173">Family B: Semantic Reading View</text>
+  <text class="t-small" x="28" y="194">Full conversation + A/B Swap TTA → Fine-tuned LLM</text>
+  <rect class="blue" x="28" y="204" width="190" height="24" rx="4" />
+  <text class="t-mono t-blue" x="123" y="220" text-anchor="middle">OOF Preds P_llm (N, 3)</text>
+
+  <!-- Arrows to Optimizer -->
+  <path class="arrow" d="M 362 92 L 392 92 L 392 128 L 410 128" />
+  <path class="arrow" d="M 362 192 L 392 192 L 392 156 L 410 156" />
+
+  <!-- Optimizer -->
+  <rect class="amber" x="414" y="76" width="174" height="132" rx="8" />
+  <text class="t-sub t-amber" x="501" y="104" text-anchor="middle">OOF Weight Search</text>
+  <text class="t-small" x="501" y="128" text-anchor="middle">Minimize CV Log Loss</text>
+  <text class="t-small" x="501" y="146" text-anchor="middle">on OOF predictions only:</text>
+  <rect class="card" x="430" y="162" width="142" height="30" rx="5" />
+  <text class="t-mono t-amber" x="501" y="181" text-anchor="middle">argmin_w LogLoss</text>
+
+  <line class="arrow-green" x1="592" y1="142" x2="616" y2="142" />
+
+  <!-- Final Blend -->
+  <rect class="green" x="620" y="76" width="186" height="132" rx="8" />
+  <text class="t-sub t-green" x="713" y="104" text-anchor="middle">Blended Submission</text>
+  <rect class="card" x="630" y="118" width="166" height="34" rx="5" />
+  <text class="t-mono" x="713" y="139" text-anchor="middle" font-size="10">w*·P_llm + (1-w*)·P_lgbm</text>
+  <text class="t-small t-green" x="713" y="178" text-anchor="middle">Complementary errors cancel out</text>
+  <text class="t-mono t-green" x="713" y="197" text-anchor="middle">→ submission.csv</text>
+
+</svg>

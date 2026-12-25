@@ -2,6 +2,36 @@
    To add a new lab: create <slug>/index.html + <slug>/lab-data.js and add one entry below. */
 window.UPURACTICE_CATALOG = [
   {
+    slug: "kaggle-llm-starter-part1",
+    updated: "2026-12-20",
+    tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
+    duration: { ja: "約 60 分", en: "~60 min" },
+    level: { ja: "入門〜初級", en: "Beginner" },
+    title: {
+      ja: "Kaggle × LLM 入門（Part 1）：探索的データ分析（EDA）から Gemma 3 LoRA 学習・オフライン初提出まで",
+      en: "Kaggle × LLM Starter (Part 1): From Exploratory Data Analysis (EDA) to Gemma 3 LoRA & First Offline Submission",
+    },
+    summary: {
+      ja: "Kaggle の常設コンペ llm-classification-finetuning を題材に、データ取得・探索的データ分析（EDA）・交差検証（CV）から、オープンモデル Gemma 3 1B の LoRA ファインチューニングと Code Competition へのオフライン初提出までを体験します（任意で Gemini API によるベンチマークも紹介）。",
+      en: "Using Kaggle's permanent llm-classification-finetuning competition, go step-by-step from data download, Exploratory Data Analysis (EDA), and Cross-Validation (CV) to fine-tuning Gemma 3 1B with LoRA and making your first offline Code Competition submission (with optional Gemini API benchmarking).",
+    },
+  },
+  {
+    slug: "kaggle-llm-starter-part2",
+    updated: "2026-12-20",
+    tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
+    duration: { ja: "約 60 分", en: "~60 min" },
+    level: { ja: "初級〜中級", en: "Beginner–Intermediate" },
+    title: {
+      ja: "Kaggle × LLM 入門（Part 2）：特徴量設計（LightGBM）・TTA・確率補正・アンサンブルでスコアを伸ばす",
+      en: "Kaggle × LLM Starter (Part 2): Improving Scores with Feature Engineering (LightGBM), TTA, Calibration & Ensembling",
+    },
+    summary: {
+      ja: "Part 1 の提出パイプラインを土台に、EDA の知見を活かした TF-IDF + LightGBM、LLM の分類定式化比較（次単語予測 vs 分類ヘッド）、テスト時データ拡張（A/B スワップ TTA）、確率のキャリブレーション補正、異種モデルアンサンブルを段階的に実践します。",
+      en: "Building on Part 1's submission pipeline, improve your score step-by-step with EDA-driven TF-IDF + LightGBM features, next-token vs. classification-head LLM formulations, A/B Swap TTA, probability calibration, and heterogeneous ensembling.",
+    },
+  },
+  {
     slug: "algorithm-optimization-agy",
     updated: "2026-12-08",
     tags: ["Antigravity", "AlphaEvolve", "Optimization", "Google Cloud"],

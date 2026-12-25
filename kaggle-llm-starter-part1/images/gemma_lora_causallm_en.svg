@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240" role="img">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.5; }
+    .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; }
+    .blue { fill: #e8f0fe; stroke: #1a73e8; stroke-width: 1.5; }
+    .blue-soft { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.2; }
+    .green { fill: #e6f4ea; stroke: #137333; stroke-width: 1.5; }
+    .amber { fill: #fef7e0; stroke: #d97706; stroke-width: 1.5; }
+    .red { fill: #fce8e6; stroke: #c5221f; stroke-width: 1.5; }
+    .slate { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.3; }
+    .t-title { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .t-sub { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+    .t-body { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 11.5px; font-weight: 400; fill: #334155; }
+    .t-small { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+    .t-muted { font-family: 'Inter', 'Noto Sans JP', 'Noto Sans CJK JP', -apple-system, sans-serif; font-size: 10.5px; font-weight: 400; fill: #64748b; }
+    .t-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .t-blue { fill: #1557b0; font-weight: 700; }
+    .t-green { fill: #137333; font-weight: 700; }
+    .t-amber { fill: #b45309; font-weight: 700; }
+    .t-red { fill: #c5221f; font-weight: 700; }
+    .arrow { stroke: #64748b; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+    .arrow-blue { stroke: #1a73e8; stroke-width: 1.8; fill: none; marker-end: url(#arr-blue); }
+    .arrow-amber { stroke: #d97706; stroke-width: 1.7; fill: none; marker-end: url(#arr-amber); }
+    .arrow-green { stroke: #137333; stroke-width: 1.7; fill: none; marker-end: url(#arr-green); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1a73e8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#137333" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="240" rx="8" />
+
+  <text class="t-title" x="20" y="28">Extracting 3-Class Probabilities from gemma-3-1b-it + LoRA (Next-Token Formulation)</text>
+
+  <!-- Step 1 -->
+  <rect class="panel" x="14" y="48" width="186" height="176" rx="8" />
+  <text class="t-sub" x="26" y="72">1. Chat-Template Prompt</text>
+  <rect class="card" x="24" y="84" width="166" height="44" rx="5" />
+  <text class="t-small" x="32" y="103">Prompt + Response A / B</text>
+  <text class="t-small t-blue" x="32" y="120">&quot;Reply with A, B, or C&quot;</text>
+  <rect class="slate" x="24" y="138" width="166" height="28" rx="5" />
+  <text class="t-mono" x="30" y="156" font-size="9.8">&lt;start_of_turn&gt;model\n</text>
+  <text class="t-muted" x="107" y="196" text-anchor="middle">MAX_LENGTH = 1024</text>
+
+  <line class="arrow-blue" x1="204" y1="136" x2="220" y2="136" />
+
+  <!-- Step 2 -->
+  <rect class="panel" x="224" y="48" width="204" height="176" rx="8" />
+  <text class="t-sub" x="236" y="72">2. Gemma 3 1B + LoRA</text>
+  <rect class="slate" x="236" y="84" width="180" height="36" rx="5" />
+  <text class="t-small" x="326" y="106" text-anchor="middle">Base 1B weights: Frozen</text>
+  <rect class="blue" x="236" y="128" width="180" height="42" rx="5" />
+  <text class="t-small t-blue" x="326" y="147" text-anchor="middle">Trainable LoRA adapters (r=8)</text>
+  <text class="t-mono t-blue" x="326" y="162" text-anchor="middle" font-size="10">q/k/v/o_proj</text>
+  <text class="t-muted" x="326" y="196" text-anchor="middle">float32 on T4 prevents NaN</text>
+
+  <line class="arrow-blue" x1="432" y1="136" x2="450" y2="136" />
+
+  <!-- Step 3 -->
+  <rect class="panel" x="454" y="48" width="172" height="176" rx="8" />
+  <text class="t-sub" x="466" y="72">3. Next-Token Logits</text>
+  <text class="t-small" x="466" y="95">From 262,144 vocab logits,</text>
+  <text class="t-small" x="466" y="112">slice the 3 answer tokens:</text>
+  <rect class="blue-soft" x="466" y="124" width="148" height="24" rx="4" />
+  <text class="t-mono t-blue" x="540" y="140" text-anchor="middle">&quot;A&quot; → z_A</text>
+  <rect class="blue-soft" x="466" y="153" width="148" height="24" rx="4" />
+  <text class="t-mono t-blue" x="540" y="169" text-anchor="middle">&quot;B&quot; → z_B</text>
+  <rect class="amber" x="466" y="182" width="148" height="24" rx="4" />
+  <text class="t-mono t-amber" x="540" y="198" text-anchor="middle">&quot;C&quot; (Tie) → z_C</text>
+
+  <line class="arrow-green" x1="630" y1="136" x2="648" y2="136" />
+
+  <!-- Step 4 -->
+  <rect class="green" x="652" y="48" width="154" height="176" rx="8" />
+  <text class="t-sub t-green" x="664" y="72">4. Softmax Output</text>
+  <text class="t-small" x="664" y="93">3 probabilities (sum=1.0)</text>
+  <rect class="card" x="664" y="108" width="130" height="98" rx="6" />
+  <text class="t-mono t-blue" x="674" y="132">P(A)   = 0.46</text>
+  <text class="t-mono" x="674" y="160">P(B)   = 0.25</text>
+  <text class="t-mono t-amber" x="674" y="188">P(Tie) = 0.29</text>
+
+</svg>

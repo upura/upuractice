@@ -73,7 +73,7 @@
   <line class="arrow-green" x1="226" y1="224" x2="246" y2="224" />
 
   <rect class="blue" x="250" y="196" width="302" height="56" rx="6" />
-  <text class="t-sub t-blue" x="401" y="217" text-anchor="middle">同じ submit_offline.py を自動で再実行</text>
+  <text class="t-sub t-blue" x="401" y="217" text-anchor="middle">同じ推論コードを自動でオフライン再実行</text>
   <text class="t-small" x="401" y="237" text-anchor="middle">制限時間（GPU 9 時間）内に全件をバッチ推論</text>
 
   <line class="arrow-green" x1="556" y1="224" x2="576" y2="224" />

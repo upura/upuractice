@@ -51,8 +51,8 @@
   <text class="t-small" x="32" y="103">Prompt + Response A / B</text>
   <text class="t-small t-blue" x="32" y="120">&quot;Reply with A, B, or C&quot;</text>
   <rect class="slate" x="24" y="138" width="166" height="28" rx="5" />
-  <text class="t-mono" x="30" y="156" font-size="9.8">&lt;start_of_turn&gt;model\n</text>
-  <text class="t-muted" x="107" y="196" text-anchor="middle">MAX_LENGTH = 1024</text>
+  <text class="t-mono" x="30" y="156" style="font-size:9.8px">&lt;start_of_turn&gt;model\n</text>
+  <text class="t-muted" x="107" y="196" text-anchor="middle">MAX_LENGTH = 600</text>
 
   <line class="arrow-blue" x1="204" y1="136" x2="220" y2="136" />
 
@@ -62,8 +62,8 @@
   <rect class="slate" x="236" y="84" width="180" height="36" rx="5" />
   <text class="t-small" x="326" y="106" text-anchor="middle">Base 1B weights: Frozen</text>
   <rect class="blue" x="236" y="128" width="180" height="42" rx="5" />
-  <text class="t-small t-blue" x="326" y="147" text-anchor="middle">Trainable LoRA adapters (r=8)</text>
-  <text class="t-mono t-blue" x="326" y="162" text-anchor="middle" font-size="10">q/k/v/o_proj</text>
+  <text class="t-small t-blue" x="326" y="147" text-anchor="middle">Trainable LoRA adapters (r=16)</text>
+  <text class="t-mono t-blue" x="326" y="162" text-anchor="middle" style="font-size:9.2px">q/k/v/o + gate/up/down_proj</text>
   <text class="t-muted" x="326" y="196" text-anchor="middle">float32 on T4 prevents NaN</text>
 
   <line class="arrow-blue" x1="432" y1="136" x2="450" y2="136" />

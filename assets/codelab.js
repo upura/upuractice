@@ -162,6 +162,12 @@
     document.getElementById("step-title").textContent = step.title[lang];
     const body = document.getElementById("step-body");
     body.innerHTML = step.html[lang];
+    body.querySelectorAll("table").forEach((tbl) => {
+      const wrap = document.createElement("div");
+      wrap.className = "table-scroll";
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+    });
     bindCopyButtons(body, t);
 
     // Bottom navigation

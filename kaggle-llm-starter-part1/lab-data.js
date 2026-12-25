@@ -639,7 +639,7 @@ sub = pd.DataFrame({
 sub.to_csv("submission.csv", index=False)</code></pre>
           </div>
 
-          <p><code>kaggle kernels push -p kaggle_submit_offline/</code> でプッシュして正常終了（公開の 3 行データなら T4 上で約 40 秒）を確認したら、Kaggle Web 画面の該当 Notebook（Code）ページから「Submit to Competition」ボタンを押すことでリーダーボードに提出できます。</p>
+          <p><code>kaggle kernels push -p kaggle_submit_offline/</code> でプッシュして正常終了（公開の 3 行データなら T4 上で約 1 分）を確認したら、Kaggle Web 画面の該当 Notebook（Code）ページから「Submit to Competition」ボタンを押すことでリーダーボードに提出できます。</p>
 
           <div class="callout info">
             <div class="callout-title">参考 Kaggle Code（Part 1 オフライン推論提出 Notebook）</div>
@@ -712,7 +712,7 @@ sub = pd.DataFrame({
 sub.to_csv("submission.csv", index=False)</code></pre>
           </div>
 
-          <p>Once <code>kaggle kernels push -p kaggle_submit_offline/</code> completes cleanly (~40 seconds on the 3-row public placeholder file on T4), open the kernel page on Kaggle and click <em>Submit to Competition</em> to score it on the leaderboard.</p>
+          <p>Once <code>kaggle kernels push -p kaggle_submit_offline/</code> completes cleanly (~1 minute on the 3-row public placeholder file on T4), open the kernel page on Kaggle and click <em>Submit to Competition</em> to score it on the leaderboard.</p>
 
           <div class="callout info">
             <div class="callout-title">Reference Kaggle Code (Part 1 Offline Submission Notebook)</div>

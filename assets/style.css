@@ -61,6 +61,7 @@ code {
   padding: 0.14em 0.42em;
   border-radius: 4px;
   border: 1px solid #e2e8f0;
+  overflow-wrap: anywhere;
 }
 
 /* ===== Header ===== */
@@ -138,6 +139,7 @@ code {
   font-weight: 500;
   padding: 5px 8px;
   border-radius: var(--radius-sm);
+  white-space: nowrap;
 }
 .topbar-link:hover {
   background: var(--bg-subtle);
@@ -172,12 +174,17 @@ code {
 
 .menu-btn {
   display: none;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
   border: 1px solid var(--border);
   background: #fff;
   color: var(--text);
   border-radius: var(--radius-sm);
   padding: 5px 9px;
-  font-size: 14px;
+  font-size: 13.5px;
+  line-height: 1.2;
   cursor: pointer;
 }
 
@@ -266,7 +273,7 @@ code {
 
 .lab-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 22px;
 }
 
@@ -634,14 +641,27 @@ code {
   padding: 0;
   color: inherit;
   font-size: inherit;
+  overflow-wrap: normal;
 }
 
 /* Tables */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 16px 0 20px;
+}
 .data-table {
   width: 100%;
   border-collapse: collapse;
   margin: 16px 0 20px;
   font-size: 14px;
+}
+.table-scroll .data-table {
+  margin: 0;
+}
+.data-table code {
+  overflow-wrap: normal;
 }
 .data-table th, .data-table td {
   border: 1px solid var(--border);
@@ -746,5 +766,16 @@ details.accordion[open] summary { margin-bottom: 10px; }
   .step-nav { left: 0; padding: 12px 16px; }
   .main-area { padding: 20px 14px 88px; }
   .step-card { padding: 22px 18px 28px; }
-  .topbar-lab-title { display: none; }
+  .topbar-lab-title, .topbar-sep { display: none; }
+}
+@media (max-width: 560px) {
+  .topbar { padding: 0 10px; gap: 8px; }
+  .topbar-left { gap: 8px; }
+  .topbar-right { gap: 6px; }
+  .menu-btn { padding: 5px 8px; font-size: 13px; }
+  .brand span:not(.brand-mark) { display: none; }
+  .topbar-link { font-size: 12.5px; padding: 4px 6px; }
+  .lang-btn { font-size: 12px; padding: 4px 8px; }
+  .portal-container { padding: 28px 16px 56px; }
+  .portal-controls .search-input { width: 100%; }
 }

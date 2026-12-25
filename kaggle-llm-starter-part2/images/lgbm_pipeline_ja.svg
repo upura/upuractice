@@ -50,7 +50,7 @@
   <rect class="card" x="26" y="94" width="142" height="36" rx="5" />
   <text class="t-small" x="97" y="116" text-anchor="middle">Prompt（質問）</text>
   <rect class="blue-soft" x="26" y="140" width="142" height="44" rx="5" />
-  <text class="t-mono t-blue" x="97" y="166" text-anchor="middle" font-size="10.2">Response A / B</text>
+  <text class="t-mono t-blue" x="97" y="166" text-anchor="middle" style="font-size:10.2px">Response A / B</text>
 
   <!-- Split arrows -->
   <path class="arrow-blue" d="M 180 112 L 204 112 L 204 88 L 222 88" />

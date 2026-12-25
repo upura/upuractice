@@ -69,13 +69,13 @@
   <rect class="panel" x="416" y="14" width="390" height="232" rx="8" />
   <text class="t-title" x="430" y="38">2. Length Bias &amp; Multi-Turn Share</text>
 
-  <text class="t-sub" x="430" y="68">Win Share in Non-Tie Comparisons (39,716 Rows)</text>
+  <text class="t-sub" x="430" y="68">Win Share in Non-Ties (39,611 Diff-Length Rows)</text>
   <rect x="430" y="78" width="222" height="26" rx="4" fill="#137333" />
   <rect x="652" y="78" width="138" height="26" rx="4" fill="#cbd5e1" />
   <line x1="610" y1="73" x2="610" y2="110" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="3,2" />
   <text class="t-muted" x="610" y="122" text-anchor="middle">50%</text>
   <text class="t-small t-green" x="430" y="122">Longer response wins: 61.6%</text>
-  <text class="t-small" x="790" y="122" text-anchor="end">Shorter / equal: 38.4%</text>
+  <text class="t-small" x="790" y="122" text-anchor="end">Shorter wins: 38.4%</text>
 
   <text class="t-sub" x="430" y="160">Conversation Turn Count (57,477 Rows)</text>
   <rect x="430" y="170" width="313" height="24" rx="4" fill="#3b82f6" />

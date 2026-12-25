@@ -3,7 +3,7 @@
 window.UPURACTICE_CATALOG = [
   {
     slug: "kaggle-llm-starter-part1",
-    updated: "2026-12-20",
+    updated: "2026-12-25",
     tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "入門〜初級", en: "Beginner" },
@@ -18,7 +18,7 @@ window.UPURACTICE_CATALOG = [
   },
   {
     slug: "kaggle-llm-starter-part2",
-    updated: "2026-12-20",
+    updated: "2026-12-25",
     tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "初級〜中級", en: "Beginner–Intermediate" },

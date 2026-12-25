@@ -55,7 +55,7 @@
 
   <rect class="blue" x="250" y="78" width="302" height="54" rx="6" />
   <text class="t-sub t-blue" x="401" y="99" text-anchor="middle">Offline Sandbox (Internet OFF)</text>
-  <text class="t-small" x="401" y="119" text-anchor="middle">Attached Gemma 3 base + Trained LoRA Dataset</text>
+  <text class="t-small" x="401" y="119" text-anchor="middle">Attached Gemma 3 base + Trained LoRA adapter</text>
 
   <line class="arrow-blue" x1="556" y1="105" x2="576" y2="105" />
 
@@ -73,7 +73,7 @@
   <line class="arrow-green" x1="226" y1="224" x2="246" y2="224" />
 
   <rect class="blue" x="250" y="196" width="302" height="56" rx="6" />
-  <text class="t-sub t-blue" x="401" y="217" text-anchor="middle">Re-runs the same submit_offline.py offline</text>
+  <text class="t-sub t-blue" x="401" y="217" text-anchor="middle">Re-runs the same inference code offline</text>
   <text class="t-small" x="401" y="237" text-anchor="middle">Batch inference across all rows within 9h GPU limit</text>
 
   <line class="arrow-green" x1="556" y1="224" x2="576" y2="224" />

@@ -72,12 +72,12 @@
 
   <line class="arrow-green" x1="592" y1="142" x2="616" y2="142" />
 
-  <!-- Final Blend -->
+  <!-- Final Weighted Average -->
   <rect class="green" x="620" y="76" width="186" height="132" rx="8" />
-  <text class="t-sub t-green" x="713" y="104" text-anchor="middle">テスト推論の加重平均</text>
+  <text class="t-sub t-green" x="713" y="104" text-anchor="middle">テスト推論の重み付き平均</text>
   <rect class="card" x="630" y="118" width="166" height="34" rx="5" />
   <text class="t-mono" x="713" y="139" text-anchor="middle" style="font-size:10px">w*·P_llm + (1-w*)·P_lgbm</text>
-  <text class="t-small t-green" x="713" y="178" text-anchor="middle" style="font-size:10.2px">悪化防止・強モデルで相乗効果</text>
+  <text class="t-small t-green" x="713" y="178" text-anchor="middle" style="font-size:9.8px">悪化を防ぎつつ精度向上を狙う</text>
   <text class="t-mono t-green" x="713" y="197" text-anchor="middle">→ submission.csv</text>
 
 </svg>

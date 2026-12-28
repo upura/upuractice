@@ -72,12 +72,12 @@
 
   <line class="arrow-green" x1="592" y1="142" x2="616" y2="142" />
 
-  <!-- Final Blend -->
+  <!-- Final Weighted Average -->
   <rect class="green" x="620" y="76" width="186" height="132" rx="8" />
-  <text class="t-sub t-green" x="713" y="104" text-anchor="middle">Blended Submission</text>
+  <text class="t-sub t-green" x="713" y="104" text-anchor="middle">Weighted Average</text>
   <rect class="card" x="630" y="118" width="166" height="34" rx="5" />
   <text class="t-mono" x="713" y="139" text-anchor="middle" style="font-size:10px">w*·P_llm + (1-w*)·P_lgbm</text>
-  <text class="t-small t-green" x="713" y="178" text-anchor="middle" style="font-size:10.2px">Safety net + synergy when strong</text>
+  <text class="t-small t-green" x="713" y="178" text-anchor="middle" style="font-size:9.8px">Avoids drops; gains when strong</text>
   <text class="t-mono t-green" x="713" y="197" text-anchor="middle">→ submission.csv</text>
 
 </svg>

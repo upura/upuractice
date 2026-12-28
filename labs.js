@@ -3,7 +3,7 @@
 window.UPURACTICE_CATALOG = [
   {
     slug: "kaggle-llm-starter-part1",
-    updated: "2026-12-25",
+    updated: "2026-12-28",
     tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "入門〜初級", en: "Beginner" },
@@ -12,13 +12,13 @@ window.UPURACTICE_CATALOG = [
       en: "Kaggle × LLM Starter (Part 1): From Exploratory Data Analysis (EDA) to Gemma 3 LoRA & First Offline Submission",
     },
     summary: {
-      ja: "Kaggle の常設コンペ llm-classification-finetuning を題材に、データ取得・探索的データ分析（EDA）・交差検証（CV）から、オープンモデル Gemma 3 1B の LoRA ファインチューニングと Code Competition へのオフライン初提出までを体験します（任意で Gemini API によるベンチマークも紹介）。",
-      en: "Using Kaggle's permanent llm-classification-finetuning competition, go step-by-step from data download, Exploratory Data Analysis (EDA), and Cross-Validation (CV) to fine-tuning Gemma 3 1B with LoRA and making your first offline Code Competition submission (with optional Gemini API benchmarking).",
+      ja: "Kaggle の常設コンペ llm-classification-finetuning を題材に、データ取得・探索的データ分析（EDA）・交差検証（CV）から、オープンモデル Gemma 3 1B の LoRA ファインチューニングと Code Competition へのオフライン初提出までを進めます（任意で Gemini API による参考実験も紹介）。",
+      en: "Using Kaggle's permanent llm-classification-finetuning competition, walk through data download, Exploratory Data Analysis (EDA), Cross-Validation (CV), Gemma 3 1B LoRA fine-tuning, and your first offline Code Competition submission (plus optional Gemini API benchmarks).",
     },
   },
   {
     slug: "kaggle-llm-starter-part2",
-    updated: "2026-12-25",
+    updated: "2026-12-28",
     tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "初級〜中級", en: "Beginner–Intermediate" },
@@ -27,8 +27,8 @@ window.UPURACTICE_CATALOG = [
       en: "Kaggle × LLM Starter (Part 2): Improving Scores with Feature Engineering (LightGBM), TTA, Calibration & Ensembling",
     },
     summary: {
-      ja: "Part 1 の提出パイプラインを土台に、EDA の知見を活かした TF-IDF + LightGBM、LLM の分類定式化比較（次単語予測 vs 分類ヘッド）、テスト時データ拡張（A/B スワップ TTA）、確率のキャリブレーション補正、異種モデルアンサンブルを段階的に実践します。",
-      en: "Building on Part 1's submission pipeline, improve your score step-by-step with EDA-driven TF-IDF + LightGBM features, next-token vs. classification-head LLM formulations, A/B Swap TTA, probability calibration, and heterogeneous ensembling.",
+      ja: "Part 1 の提出パイプラインをもとに、TF-IDF と LightGBM による特徴量設計、LLM の分類方式の比較（次単語予測 vs 分類ヘッド）、A/B スワップ TTA、確率補正、異種モデルの重み付き平均（アンサンブル）に取り組みます。",
+      en: "Building on Part 1's submission pipeline, work through TF-IDF + LightGBM feature engineering, next-token vs. classification-head LLM setups, A/B Swap TTA, probability calibration, and weighted-average ensembling across model families.",
     },
   },
   {

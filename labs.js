@@ -4,7 +4,7 @@ window.UPURACTICE_CATALOG = [
   {
     slug: "kaggle-llm-starter-part1",
     updated: "2026-12-28",
-    tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
+    tags: ["Kaggle", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "入門〜初級", en: "Beginner" },
     title: {
@@ -19,7 +19,7 @@ window.UPURACTICE_CATALOG = [
   {
     slug: "kaggle-llm-starter-part2",
     updated: "2026-12-28",
-    tags: ["Kaggle", "LLM", "Gemma", "Gemini", "Antigravity", "Data Science"],
+    tags: ["Kaggle", "Gemini", "Antigravity", "Data Science"],
     duration: { ja: "約 60 分", en: "~60 min" },
     level: { ja: "初級〜中級", en: "Beginner–Intermediate" },
     title: {
@@ -64,7 +64,7 @@ window.UPURACTICE_CATALOG = [
   {
     slug: "setup-cloud-shell-agy",
     updated: "2026-12-08",
-    tags: ["Setup", "Cloud Shell", "Antigravity"],
+    tags: ["Setup", "Antigravity"],
     duration: { ja: "約 5 分", en: "~5 min" },
     level: { ja: "共通準備", en: "Common Setup" },
     title: {
